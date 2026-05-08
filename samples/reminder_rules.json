@@ -1,0 +1,6 @@
+{
+  "urgent_due_hours": 6,
+  "send_importance_threshold": 4,
+  "hold_due_hours": 48,
+  "safety": "sample-first / draft-only / no-message-send / confirmation-required"
+}

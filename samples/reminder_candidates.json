@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rem-001",
+    "title": "Project status follow-up",
+    "channel": "email",
+    "due_in_hours": 2,
+    "importance": 5,
+    "context_ready": true,
+    "recipient_known": true,
+    "already_done": false,
+    "requires_confirmation": true,
+    "note": "Confirm wording before sending a status follow-up."
+  },
+  {
+    "id": "rem-002",
+    "title": "Draft review reminder",
+    "channel": "chat",
+    "due_in_hours": 8,
+    "importance": 4,
+    "context_ready": true,
+    "recipient_known": true,
+    "already_done": false,
+    "requires_confirmation": false,
+    "note": "Useful reminder candidate, but still draft-only."
+  },
+  {
+    "id": "rem-003",
+    "title": "Missing requirement clarification",
+    "channel": "email",
+    "due_in_hours": 4,
+    "importance": 4,
+    "context_ready": false,
+    "recipient_known": true,
+    "already_done": false,
+    "requires_confirmation": false,
+    "note": "Need the missing requirement before any reminder."
+  },
+  {
+    "id": "rem-004",
+    "title": "Optional reading nudge",
+    "channel": "none",
+    "due_in_hours": 72,
+    "importance": 1,
+    "context_ready": true,
+    "recipient_known": false,
+    "already_done": false,
+    "requires_confirmation": false,
+    "note": "Low value and no recipient."
+  },
+  {
+    "id": "rem-005",
+    "title": "Completed invoice check",
+    "channel": "email",
+    "due_in_hours": 1,
+    "importance": 3,
+    "context_ready": true,
+    "recipient_known": true,
+    "already_done": true,
+    "requires_confirmation": false,
+    "note": "Already handled; do not remind."
+  },
+  {
+    "id": "rem-006",
+    "title": "Weekly planning prompt",
+    "channel": "calendar_note",
+    "due_in_hours": 24,
+    "importance": 2,
+    "context_ready": true,
+    "recipient_known": true,
+    "already_done": false,
+    "requires_confirmation": false,
+    "note": "Hold until the planning window is closer."
+  }
+]

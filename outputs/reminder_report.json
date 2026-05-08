@@ -1,0 +1,157 @@
+{
+  "summary": {
+    "candidates_scanned": 6,
+    "counts": {
+      "needs_confirmation": 1,
+      "send_candidate": 1,
+      "needs_context": 2,
+      "skip": 1,
+      "hold": 1
+    },
+    "confirmation_queue_count": 2,
+    "draft_note_count": 2,
+    "safety": "sample-first / draft-only / no-message-send / confirmation-required"
+  },
+  "items": [
+    {
+      "reminder": {
+        "id": "rem-001",
+        "title": "Project status follow-up",
+        "channel": "email",
+        "due_in_hours": 2
+      },
+      "classification": {
+        "category": "needs_confirmation",
+        "severity": "review",
+        "reason": "outbound reminder requires human confirmation",
+        "recommended_action": "review_draft_before_send",
+        "draft_note_candidate": true,
+        "requires_external_action": true
+      },
+      "note": "Confirm wording before sending a status follow-up."
+    },
+    {
+      "reminder": {
+        "id": "rem-002",
+        "title": "Draft review reminder",
+        "channel": "chat",
+        "due_in_hours": 8
+      },
+      "classification": {
+        "category": "send_candidate",
+        "severity": "medium",
+        "reason": "due_in_hours=8 / importance=4 is reminder-worthy",
+        "recommended_action": "prepare_draft_for_review",
+        "draft_note_candidate": true,
+        "requires_external_action": true
+      },
+      "note": "Useful reminder candidate, but still draft-only."
+    },
+    {
+      "reminder": {
+        "id": "rem-003",
+        "title": "Missing requirement clarification",
+        "channel": "email",
+        "due_in_hours": 4
+      },
+      "classification": {
+        "category": "needs_context",
+        "severity": "review",
+        "reason": "missing context before a reminder can be reviewed",
+        "recommended_action": "collect_context_before_reminder",
+        "draft_note_candidate": false,
+        "requires_external_action": false
+      },
+      "note": "Need the missing requirement before any reminder."
+    },
+    {
+      "reminder": {
+        "id": "rem-004",
+        "title": "Optional reading nudge",
+        "channel": "none",
+        "due_in_hours": 72
+      },
+      "classification": {
+        "category": "needs_context",
+        "severity": "review",
+        "reason": "missing recipient before a reminder can be reviewed",
+        "recommended_action": "collect_context_before_reminder",
+        "draft_note_candidate": false,
+        "requires_external_action": false
+      },
+      "note": "Low value and no recipient."
+    },
+    {
+      "reminder": {
+        "id": "rem-005",
+        "title": "Completed invoice check",
+        "channel": "email",
+        "due_in_hours": 1
+      },
+      "classification": {
+        "category": "skip",
+        "severity": "none",
+        "reason": "candidate is already handled",
+        "recommended_action": "do_not_send_reminder",
+        "draft_note_candidate": false,
+        "requires_external_action": false
+      },
+      "note": "Already handled; do not remind."
+    },
+    {
+      "reminder": {
+        "id": "rem-006",
+        "title": "Weekly planning prompt",
+        "channel": "calendar_note",
+        "due_in_hours": 24
+      },
+      "classification": {
+        "category": "hold",
+        "severity": "low",
+        "reason": "not urgent enough for immediate reminder",
+        "recommended_action": "hold_until_closer_to_due_time",
+        "draft_note_candidate": false,
+        "requires_external_action": false
+      },
+      "note": "Hold until the planning window is closer."
+    }
+  ],
+  "draft_notes": [
+    {
+      "reminder_id": "rem-001",
+      "draft_only": true,
+      "title": "Draft reminder: Project status follow-up",
+      "body": "Draft-only reminder note. Review before any outbound communication.\n\nReason: outbound reminder requires human confirmation\nSuggested channel: email\nContext note: Confirm wording before sending a status follow-up."
+    },
+    {
+      "reminder_id": "rem-002",
+      "draft_only": true,
+      "title": "Draft reminder: Draft review reminder",
+      "body": "Draft-only reminder note. Review before any outbound communication.\n\nReason: due_in_hours=8 / importance=4 is reminder-worthy\nSuggested channel: chat\nContext note: Useful reminder candidate, but still draft-only."
+    }
+  ],
+  "confirmation_queue": [
+    {
+      "id": "confirm-rem-001",
+      "title": "Project status follow-up",
+      "reminder_id": "rem-001",
+      "channel": "email",
+      "recommended_action": "review_draft_before_send",
+      "reason": "outbound reminder requires human confirmation",
+      "draft_title": "Draft reminder: Project status follow-up",
+      "side_effect_status": "not_executed",
+      "requires_human_review": true
+    },
+    {
+      "id": "confirm-rem-002",
+      "title": "Draft review reminder",
+      "reminder_id": "rem-002",
+      "channel": "chat",
+      "recommended_action": "prepare_draft_for_review",
+      "reason": "due_in_hours=8 / importance=4 is reminder-worthy",
+      "draft_title": "Draft reminder: Draft review reminder",
+      "side_effect_status": "not_executed",
+      "requires_human_review": true
+    }
+  ]
+}
